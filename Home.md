@@ -1,9 +1,18 @@
 ONE OkChain使用帮助
 
-1，创建钱包
-![](http://hkimage1.yuyin365.com/one-okex-help/create-wallet1.png =100x100)
+1，创建钱包  
+按照App引导创建钱包  
+</br>
+<img src="http://hkimage1.yuyin365.com/one-okex-help/create-wallet1.png" width="100px" />
+</br>
 
 2，选择OkChain
+启动App后，选择钱包，从右上角选择OKB链  
+</br>
+<img src="http://hkimage1.yuyin365.com/one-okex-help/1-okex-wallet.png" width="100px" />
+</br>
+
+
 
 3，转账，收款
 
