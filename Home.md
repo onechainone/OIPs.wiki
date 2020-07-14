@@ -28,8 +28,8 @@ ONE OkChain使用帮助
 
 6，进入买卖界面
 在交易界面，选择任意一个交易对，即可进入买卖界面。  
-<img src="http://hkimage1.yuyin365.com/one-okex-help/4-okex-trade.png" width="160px" />
+<img src="http://hkimage1.yuyin365.com/one-okex-help/5-okex-trade.png" width="160px" />
 
 7，进入K线界面
 在买卖界面，选择右上角K线图标，即可进入K线界面。  
-<img src="http://hkimage1.yuyin365.com/one-okex-help/4-okex-kline.png" width="160px" />
+<img src="http://hkimage1.yuyin365.com/one-okex-help/6-okex-kline.png" width="160px" />
