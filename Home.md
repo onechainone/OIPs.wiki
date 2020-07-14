@@ -1,6 +1,7 @@
 ONE OkChain使用帮助
 
 1，创建钱包
+![](http://hkimage1.yuyin365.com/one-okex-help/create-wallet1.png =100x100)
 
 2，选择OkChain
 
